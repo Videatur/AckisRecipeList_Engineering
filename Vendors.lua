@@ -13,17 +13,15 @@ local module = addon:GetModule(private.module_name)
 local L = _G.LibStub("AceLocale-3.0"):GetLocale(addon.constants.addon_name)
 
 local Z = constants.ZONE_NAMES
-local V = constants.GAME_VERSIONS
 
 -----------------------------------------------------------------------
 -- What we _really_ came here to see...
 -----------------------------------------------------------------------
 function module:InitializeVendors()
-	local function AddVendor(vendorID, vendorName, zoneName, coordX, coordY, faction, expansionID)
+	local function AddVendor(vendorID, vendorName, zoneName, coordX, coordY, faction)
 		addon.AcquireTypes.Vendor:AddEntity(module, {
 			coord_x = coordX,
 			coord_y = coordY,
-			expansionID = expansionID,
 			faction = faction,
 			identifier = vendorID,
 			item_list = {},
@@ -32,83 +30,47 @@ function module:InitializeVendors()
 		})
 	end
 
-	-----------------------------------------------------------------------
-	-- Vanilla
-	-----------------------------------------------------------------------
-	AddVendor(1304,		L["Darian Singh"],					Z.STORMWIND_CITY,				29.6, 	67.8,	"Alliance",	V.ORIG)
-	AddVendor(2687,		L["Gnaz Blunderflame"],				Z.STRANGLETHORN_VALE,			51.0, 	35.2,	"Neutral",	V.ORIG)
-	AddVendor(2688,		L["Ruppo Zipcoil"],					Z.THE_HINTERLANDS,				34.2,	37.8,	"Neutral",	V.ORIG)
-	AddVendor(2838,		L["Crazk Sparks"],					Z.STRANGLETHORN_VALE,			28.2, 	76.6,	"Neutral",	V.ORIG)
-	AddVendor(3413,		L["Sovik"],							Z.ORGRIMMAR,					75.6, 	25.2,	"Horde",	V.ORIG)
-	AddVendor(3495,		L["Gagsprocket"],					Z.THE_BARRENS,					62.6, 	36.2,	"Neutral",	V.ORIG)
-	AddVendor(5175,		L["Gearcutter Cogspinner"],			Z.IRONFORGE,					68.0,	43.1,	"Alliance",	V.ORIG)
-	AddVendor(6730,		L["Jinky Twizzlefixxit"],			Z.THOUSAND_NEEDLES,				77.7,	77.8,	"Alliance",	V.ORIG)
-	AddVendor(6777,		L["Zan Shivsproket"],				Z.ALTERAC_MOUNTAINS,			86.0, 	80.0,	"Neutral",	V.ORIG)
-	AddVendor(8131,		L["Blizrik Buckshot"],				Z.TANARIS,						50.8, 	27.6,	"Neutral",	V.ORIG)
-	AddVendor(8679,		L["Knaz Blunderflame"],				Z.STRANGLETHORN_VALE,			51.0, 	35.2,	"Neutral",	V.ORIG)
-	AddVendor(11185,	L["Xizzer Fizzbolt"],				Z.WINTERSPRING,					60.8, 	38.6,	"Neutral",	V.ORIG)
-	AddVendor(14637,	L["Zorbin Fandazzle"],				Z.FERALAS,						44.8, 	43.4,	"Neutral",	V.ORIG)
 
-	-----------------------------------------------------------------------
-	-- TBC
-	-----------------------------------------------------------------------
-	AddVendor(16657,	L["Feera"],							Z.THE_EXODAR,		        	54.0,	90.5,	"Alliance",	V.TBC)
-	AddVendor(16782,	L["Yatheon"],						Z.SILVERMOON_CITY,				75.6,	40.7,	"Horde",	V.TBC)
-	AddVendor(18484,	L["Wind Trader Lathrai"],			Z.SHATTRATH_CITY,				72.3,	31.0,	"Neutral",	V.TBC)
-	AddVendor(18775,	L["Lebowski"],						Z.HELLFIRE_PENINSULA,			55.7,	65.5,	"Alliance",	V.TBC)
-	AddVendor(19351,	L["Daggle Ironshaper"],				Z.SHADOWMOON_VALLEY_OUTLAND,	36.8,	54.4,	"Alliance",	V.TBC)
-	AddVendor(19383,	L["Captured Gnome"],				Z.ZANGARMARSH,					32.5,	48.1,	"Horde",	V.TBC)
-	AddVendor(19661,	L["Viggz Shinesparked"],			Z.SHATTRATH_CITY,				64.9,	69.1,	"Neutral",	V.TBC)
-	AddVendor(19836,	L["Mixie Farshot"],					Z.HELLFIRE_PENINSULA,			61.1,	81.5,	"Horde",	V.TBC)
-
-	-----------------------------------------------------------------------
-	-- Wrath of The Lich King
-	-----------------------------------------------------------------------
-	AddVendor(28722,	L["Bryan Landers"],					Z.DALARAN_NORTHREND,			39.1,	26.5,	"Neutral",	V.WOTLK)
-	AddVendor(33594,	L["Fizzix Blastbolt"],				Z.ICECROWN,						72.2,	20.9,	"Neutral",	V.WOTLK)
-	AddVendor(35826,	L["Kaye Toogie"],					Z.DALARAN_NORTHREND,			34.0,	35.6,	"Neutral",	V.WOTLK)
-
-	-----------------------------------------------------------------------
-	-- Cataclysm
-	-----------------------------------------------------------------------
-	AddVendor(1304,		L["Darian Singh"],					Z.STORMWIND_CITY,				42.6,	76.8,	"Alliance",	V.CATA)
-	AddVendor(2687,		L["Gnaz Blunderflame"],				Z.NORTHERN_STRANGLETHORN,		67.5,	61.5,	"Neutral",	V.CATA)
-	AddVendor(2838,		L["Crazk Sparks"],					Z.THE_CAPE_OF_STRANGLETHORN,	43.0,	72.8,	"Neutral",	V.CATA)
-	AddVendor(3413,		L["Sovik"],							Z.ORGRIMMAR,					56.8, 	56.4,	"Horde",	V.CATA)
-	AddVendor(3495,		L["Gagsprocket"],					Z.NORTHERN_BARRENS,				68.4,	69.2,	"Neutral",	V.CATA)
-	AddVendor(6777,		L["Zan Shivsproket"],				Z.HILLSBRAD_FOOTHILLS,			71.2,	45.2,	"Neutral",	V.CATA)
-	AddVendor(8679,		L["Knaz Blunderflame"],				Z.NORTHERN_STRANGLETHORN,		67.7,	61.1,	"Neutral",	V.CATA)
-	AddVendor(11185,	L["Xizzer Fizzbolt"],				Z.WINTERSPRING,					59.2, 	50.8,	"Neutral",	V.CATA)
-	AddVendor(14637,	L["Zorbin Fandazzle"],				Z.FERALAS,						48.7,	44.8,	"Neutral",	V.CATA)
-	AddVendor(41435,	L["Fradd Swiftgear"],				Z.WETLANDS,						26.8, 	26.0,	"Alliance",	V.CATA)
-	AddVendor(45546,	L["Vizna Bangwrench"],				Z.ORGRIMMAR,					36.4,	86.4,	"Horde",	V.CATA)
-	AddVendor(45843,	L["Yuka Screwspigot"],				Z.BLACKROCK_DEPTHS,				37.0,	79.0,	"Neutral",	V.CATA)
-	AddVendor(49918,	L["Buckslappy"],					Z.BADLANDS,						90.9,	38.8,	"Neutral",	V.CATA)
-	AddVendor(52655,	L["Palehoof's Big Bag of Parts"],	Z.THUNDER_BLUFF,				36.2,	60.2,	"Horde",	V.CATA)
-
-	-----------------------------------------------------------------------
-	-- Mists of Pandaria
-	-----------------------------------------------------------------------
-	AddVendor(67976,	L["Tinkmaster Overspark"],			Z.KRASARANG_WILDS,				16.5,	79.3,	"Alliance",	V.MOP)
-
-	-----------------------------------------------------------------------
-	-- Warlords of Dreanor
-	-----------------------------------------------------------------------
-	AddVendor(77365,	L["Zaren Hoffle"],					Z.LUNARFALL,					0.0,	0.0,	"Alliance",	V.WOD) -- Alliance Garrison
-	AddVendor(79826,	L["Pozzlow"],						Z.FROSTWALL,					0.0,	0.0,	"Horde",	V.WOD) -- Horde Garrison
-	AddVendor(87065,	L["Sean Catchpole"],				Z.STORMSHIELD,					47.8,	40.6,	"Alliance",	V.WOD) -- Alliance Ashran
-	AddVendor(87552,	L["Nik Steelrings"],				Z.WARSPEAR,						70.6,	39.6,	"Horde",	V.WOD) -- Alliance Ashran
-
-	-----------------------------------------------------------------------
-	-- Legion
-	-----------------------------------------------------------------------
-	AddVendor(90866,	L["Tinkmaster Overspark"],			Z.STORMHEIM,					33.6,	50.8,	"Neutral",	V.LEGION)
-	AddVendor(102196,	L["Fargo Flintlocke"],				Z.AZSUNA,						43.0,	62.8,	"Neutral",	V.LEGION)
-
-	-----------------------------------------------------------------------
-	-- Battle for Azeroth
-	-----------------------------------------------------------------------
-	AddVendor(147070,	L["Micro Zoox"],					Z.DUN_MOROGH,					34.0,	37.6,	"Neutral",	V.BFA)
+	AddVendor(1304,		L["Darian Singh"],					Z.STORMWIND_CITY,				42.6, 	77.0,	"Alliance")
+	AddVendor(2682, 	L["Fradd Swiftgear"], 				Z.WETLANDS, 					26.4, 	25.8, 	"Alliance")
+	AddVendor(2683, 	L["Namdo Bizzfizzle"], 				Z.DUN_MOROGH, 					21.9, 	31.9, 	"Alliance")
+	AddVendor(2684, 	L["Rizz Loosebolt"], 				Z.ALTERAC_MOUNTAINS, 			47.2, 	35.2, 	"Neutral")
+	AddVendor(2685, 	L["Mazk Snipeshot"], 				Z.STRANGLETHORN_VALE, 			28.4, 	75.0, 	"Neutral")
+	AddVendor(2687,		L["Gnaz Blunderflame"],				Z.STRANGLETHORN_VALE,			51.0, 	35.2,	"Neutral")
+	AddVendor(2688,		L["Ruppo Zipcoil"],					Z.THE_HINTERLANDS,				34.2,	37.8,	"Neutral")
+	AddVendor(2838,		L["Crazk Sparks"],					Z.STRANGLETHORN_VALE,			28.2, 	76.6,	"Neutral")
+	AddVendor(3134, 	L["Kzixx"], 						Z.DUSKWOOD, 					81.8, 	19.8, 	"Neutral")
+	AddVendor(3413,		L["Sovik"],							Z.ORGRIMMAR,					75.6, 	25.2,	"Horde")
+	AddVendor(3495,		L["Gagsprocket"],					Z.THE_BARRENS,					62.6, 	36.2,	"Neutral")
+	AddVendor(3537, 	L["Zixil"], 						Z.HILLSBRAD_FOOTHILLS, 			55.6, 	34.6, 	"Neutral")
+	AddVendor(4086, 	L["Veenix"], 						Z.STONETALON_MOUNTAINS, 		58.2, 	51.6, 	"Neutral")
+	AddVendor(5175,		L["Gearcutter Cogspinner"],			Z.IRONFORGE,					68.0,	43.1,	"Alliance")
+	AddVendor(6730,		L["Jinky Twizzlefixxit"],			Z.THOUSAND_NEEDLES, 			77.7, 	77.8, 	"Neutral")
+	AddVendor(6777,		L["Zan Shivsproket"],				Z.ALTERAC_MOUNTAINS,			86.0, 	80.0,	"Neutral")
+	AddVendor(8131,		L["Blizrik Buckshot"],				Z.TANARIS,						50.8, 	27.6,	"Neutral")
+	AddVendor(8678, 	L["Jubie Gadgetspring"], 			Z.AZSHARA, 						45.2, 	90.8, 	"Neutral")
+	AddVendor(8679,		L["Knaz Blunderflame"],				Z.STRANGLETHORN_VALE,			51.0, 	35.2,	"Neutral")
+	AddVendor(9544, 	L["Yuka Screwspigot"], 				Z.BURNING_STEPPES, 				66.0, 	22.0, 	"Neutral")
+	AddVendor(11185,	L["Xizzer Fizzbolt"],				Z.WINTERSPRING,					60.8, 	38.6,	"Neutral")
+	AddVendor(12246, 	L["Super-Seller 680"], 				Z.DESOLACE, 					40.6, 	79.2, 	"Neutral")
+	AddVendor(14637,	L["Zorbin Fandazzle"],				Z.FERALAS,						44.8, 	43.4,	"Neutral")
+	AddVendor(14921, 	L["Rin'wosho the Trader"], 			Z.STRANGLETHORN_VALE, 			15.0, 	16.0, 	"Neutral")
+	AddVendor(15909, 	L["Fariel Starsong"], 				Z.MOONGLADE, 					53.6, 	35.4, 	"Neutral")
+	AddVendor(213077, 	L["Elaine Compton"], 				Z.STORMWIND_CITY, 				54.4, 	60.8, 	"Alliance")
+	AddVendor(214070, 	L["Jornah"], 						Z.ORGRIMMAR, 					51.4, 	63.8, 	"Horde")
+	AddVendor(214096, 	L["Dokimi"], 						Z.THUNDER_BLUFF, 				39.4, 	53.4, 	"Horde")
+	AddVendor(214098, 	L["Gishah"], 						Z.UNDERCITY, 					64.4, 	38.4, 	"Horde")
+	AddVendor(214099, 	L["Tamelyn Aldridge"], 				Z.IRONFORGE, 					24.4, 	67.4, 	"Alliance")
+	AddVendor(214101, 	L["Marcy Baker"], 					Z.DARNASSUS, 					59.8, 	56.4, 	"Alliance")
+   	AddVendor(216672, 	L["Namdo Bizzfizzle"], 				Z.DUN_MOROGH, 					21.9, 	31.9, 	"Alliance")
+	AddVendor(217689, 	L["Ziri \"The Wrench\" Littlesprocket"], Z.GNOMEREGAN, 				0, 		0, 		"Neutral")
+    AddVendor(222261, 	L["Maximillian \"The Greaser\""], 	Z.THOUSAND_NEEDLES, 			79.8, 	77.2, 	"Neutral")
+	AddVendor(248200, 	L["Fizzlefuse"], 					Z.THE_BARRENS, 					49.8, 	29.6, 	"Horde")
+	AddVendor(253139, 	L["Gorhak"], 						Z.DESOLACE, 					66.3, 	79.5, 	"Neutral")
+	AddVendor(253140, 	L["Molkar"], 						Z.DESOLACE, 					35.7, 	92.1, 	"Neutral")
+	AddVendor(256733, 	L["Fritz Fizzle"], 					Z.REDRIDGE_MOUNTAINS, 			10.4, 	74.2, 	"Alliance")
+	AddVendor(260565, 	L["Kor'gar"], 						Z.RIVERGLADES, 					77.6, 	50.8, 	"Neutral")
+	AddVendor(260566, 	L["Fizzix Boomshot"], 				Z.RIVERGLADES, 					78.6, 	53.6, 	"Neutral")
 
 	self.InitializeVendors = nil
 end

@@ -2,7 +2,7 @@
 -- Constants
 -------------------------------------------------------------------------------
 local MODULE_NAME = "Engineering"
-local MODULE_VERSION = 4
+local MODULE_VERSION = 5
 
 -------------------------------------------------------------------------------
 -- AddOn namespace.
@@ -23,6 +23,7 @@ if MODULE_VERSION ~= addon.SUPPORTED_MODULE_VERSION then
 end
 
 private.addon = addon
+private.module_name = MODULE_NAME
 
 local module = addon:NewModule(MODULE_NAME)
 
@@ -39,11 +40,10 @@ end
 
 function module:OnEnable()
 	addon.CreateProfessionFromModule(self)
-
-	self:InitializeDiscoveries()
-	self:InitializeMobDrops()
-	self:InitializeQuests()
-	self:InitializeTrainers()
-	self:InitializeVendors()
-	self:InitializeRecipes()
+	if self.InitializeDiscoveries then self:InitializeDiscoveries() end
+	if self.InitializeMobDrops then self:InitializeMobDrops() end
+	if self.InitializeQuests then self:InitializeQuests() end
+	if self.InitializeTrainers then self:InitializeTrainers() end
+	if self.InitializeVendors then self:InitializeVendors() end
+	if self.InitializeRecipes then self:InitializeRecipes() end
 end
