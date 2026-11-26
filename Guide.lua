@@ -13,47 +13,36 @@ module.Guide = {
 ["id"] = "apprentice",
 ["steps"] = {
 {
+["note"] = "Make 66 powders. Reserve all of them for Rough Copper Bombs.",
+["to"] = 30,
 ["from"] = 1,
 ["id"] = "1-30",
-["note"] = "Craft all 60 powders and reserve them for Rough Copper Bombs. Continue beyond the estimated count only if needed for skill.",
-["to"] = 30,
 ["variants"] = {
 {
-["count"] = 60,
+["outputItemID"] = 4357,
+["requiredTools"] = {
+
+},
+["count"] = 66,
+["outputCount"] = 1,
+["title"] = "Rough Blasting Powder",
 ["materials"] = {
 {
 2835,
-60
+66
 }
 },
-["outputCount"] = 1,
-["outputItemID"] = 4357,
-["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-}
-},
-["spellID"] = 3918,
-["title"] = "Rough Blasting Powder"
+["spellID"] = 3918
 }
 }
 },
 {
+["note"] = "Make and save 33 handfuls of bolts for the bombs. Buy a Blacksmith Hammer before crafting.",
+["to"] = 50,
 ["from"] = 30,
 ["id"] = "30-50",
-["note"] = "Keep all 30 handfuls of bolts for the bombs. Acquire a Blacksmith Hammer before crafting.",
-["to"] = 50,
 ["variants"] = {
 {
-["count"] = 30,
-["materials"] = {
-{
-2840,
-30
-}
-},
-["outputCount"] = 1,
 ["outputItemID"] = 4359,
 ["requiredTools"] = {
 {
@@ -61,8 +50,16 @@ module.Guide = {
 ["quantity"] = 1
 }
 },
-["spellID"] = 3922,
-["title"] = "Handful of Copper Bolts"
+["count"] = 33,
+["outputCount"] = 1,
+["title"] = "Handful of Copper Bolts",
+["materials"] = {
+{
+2840,
+33
+}
+},
+["spellID"] = 3922
 }
 }
 },
@@ -118,107 +115,89 @@ module.Guide = {
 ["id"] = "journeyman",
 ["steps"] = {
 {
+["note"] = "Use the saved bolts and powders. Train Journeyman before reaching 75 to keep gaining skill.",
+["to"] = 75,
 ["from"] = 51,
 ["id"] = "51-75",
-["note"] = "Use the saved bolts and rough powder. Yellow crafts may need extra materials.",
-["to"] = 75,
 ["variants"] = {
 {
-["count"] = 30,
+["requiredTools"] = {
+{
+["itemID"] = 5956,
+["quantity"] = 1
+}
+},
+["count"] = 33,
+["title"] = "Rough Copper Bomb",
 ["materials"] = {
 {
 2589,
-30
+33
 },
 {
 2840,
-30
+33
 },
 {
 4357,
-60
+66
 },
 {
 4359,
-30
+33
 }
 },
-["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-}
-},
-["spellID"] = 3923,
-["title"] = "Rough Copper Bomb"
+["spellID"] = 3923
 }
 }
 },
 {
+["note"] = "Save all 51 powders for Coarse Dynamite.",
+["to"] = 90,
 ["from"] = 75,
 ["id"] = "75-90",
-["note"] = "Make and retain all 60 powders for Coarse Dynamite.",
-["to"] = 90,
 ["variants"] = {
 {
-["count"] = 60,
+["outputItemID"] = 4364,
+["requiredTools"] = {
+
+},
+["count"] = 51,
+["outputCount"] = 1,
+["title"] = "Coarse Blasting Powder",
 ["materials"] = {
 {
 2836,
-60
+51
 }
 },
-["outputCount"] = 1,
-["outputItemID"] = 4364,
-["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-}
-},
-["spellID"] = 3929,
-["title"] = "Coarse Blasting Powder"
+["spellID"] = 3929
 }
 }
 },
 {
+["note"] = "Use the saved coarse powder. If the green crafts leave you short, use another recipe that still grants skill.",
+["to"] = 100,
 ["from"] = 90,
 ["id"] = "90-100",
-["note"] = "Use the saved coarse powder. Skill gains become less reliable near the end.",
-["to"] = 100,
 ["variants"] = {
 {
-["count"] = 20,
+["requiredTools"] = {
+
+},
+["count"] = 17,
+["title"] = "Coarse Dynamite",
 ["materials"] = {
 {
 2589,
-20
+17
 },
 {
 4364,
-60
+51
 }
 },
-["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-}
-},
-["spellID"] = 3931,
-["title"] = "Coarse Dynamite"
+["spellID"] = 3931
 }
 }
 },
@@ -237,14 +216,7 @@ module.Guide = {
 }
 },
 ["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-}
+
 },
 ["spellID"] = 3973,
 ["title"] = "Silver Contact"
@@ -262,10 +234,6 @@ module.Guide = {
 }
 },
 ["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
 {
 ["itemID"] = 6219,
 ["quantity"] = 1
@@ -300,10 +268,6 @@ module.Guide = {
 {
 ["itemID"] = 5956,
 ["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
 }
 },
 ["spellID"] = 3938,
@@ -330,10 +294,6 @@ module.Guide = {
 }
 },
 ["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
 {
 ["itemID"] = 6219,
 ["quantity"] = 1
@@ -425,14 +385,7 @@ module.Guide = {
 ["outputCount"] = 1,
 ["outputItemID"] = 4382,
 ["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-}
+
 },
 ["spellID"] = 3953,
 ["title"] = "Bronze Framework"
@@ -442,7 +395,7 @@ module.Guide = {
 {
 ["from"] = 160,
 ["id"] = "160-175",
-["note"] = "Use 30 saved Heavy Blasting Powder, 15 gizmos and 15 frameworks. Beyond the beta cap, Goblin specialization may require five sheep; save them if planning that specialization.",
+["note"] = "Use 30 saved Heavy Blasting Powder, 15 gizmos and 15 frameworks. For Goblin Engineering, keep five Explosive Sheep. Nixx Sprocketspring in Gadgetzan also requires 20 Big Iron Bombs and 20 Solid Dynamite for Show Your Work.",
 ["to"] = 175,
 ["variants"] = {
 {
@@ -483,7 +436,7 @@ module.Guide = {
 {
 ["from"] = 175,
 ["id"] = "175-194",
-["note"] = "Full 1-300 route: make 60 powders from 120 Solid Stone. Reserve 20 for triggers and 40 for Hi-Explosive Bombs. The source also offers a grenade route for the beta cap; this guide budgets the complete powder route.",
+["note"] = "Make 60 powders from 120 Solid Stone. Reserve 20 for Unstable Triggers and 40 for Hi-Explosive Bombs.",
 ["to"] = 194,
 ["variants"] = {
 {
@@ -497,14 +450,7 @@ module.Guide = {
 ["outputCount"] = 1,
 ["outputItemID"] = 10505,
 ["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-}
+
 },
 ["spellID"] = 12585,
 ["title"] = "Solid Blasting Powder"
@@ -514,7 +460,7 @@ module.Guide = {
 {
 ["from"] = 194,
 ["id"] = "194-195",
-["note"] = "Keep the Micro-Adjustor. If still below 195, repeat a skill-giving recipe; additional crafts are not included in the estimate.",
+["note"] = "Keep the Micro-Adjustor. If you are still below 195, make Iron Grenades or another recipe that can still grant skill. Budget extra materials for those crafts.",
 ["to"] = 195,
 ["variants"] = {
 {
@@ -531,10 +477,6 @@ module.Guide = {
 {
 ["itemID"] = 5956,
 ["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
 }
 },
 ["spellID"] = 12590,
@@ -545,7 +487,7 @@ module.Guide = {
 {
 ["from"] = 195,
 ["id"] = "195-200",
-["note"] = "Allow extra Mithril Bars if six tubes do not reach 200.",
+["note"] = "Allow extra Mithril Bars if six tubes do not reach 200. For Gnomish Engineering, keep six Mithril Tubes and bring an Accurate Scope and two Advanced Target Dummies to Tinkmaster Overspark in Ironforge (Alliance) or Oglethorpe Obnoticus in Booty Bay (Horde). Both specializations open at level 30 and Engineering 200.",
 ["to"] = 200,
 ["variants"] = {
 {
@@ -559,14 +501,6 @@ module.Guide = {
 ["requiredTools"] = {
 {
 ["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-},
-{
-["itemID"] = 10498,
 ["quantity"] = 1
 }
 },
@@ -596,7 +530,7 @@ module.Guide = {
 {
 ["from"] = 200,
 ["id"] = "200-215",
-["note"] = "Untested Forever beta chapter. Visit Buzzek at 200. Reserve all 20 triggers for the bombs at 238.",
+["note"] = "Visit Buzzek at 200. Reserve all 20 triggers for the bombs at 238.",
 ["to"] = 215,
 ["variants"] = {
 {
@@ -625,10 +559,6 @@ module.Guide = {
 {
 ["itemID"] = 6219,
 ["quantity"] = 1
-},
-{
-["itemID"] = 10498,
-["quantity"] = 1
 }
 },
 ["spellID"] = 12591,
@@ -639,7 +569,7 @@ module.Guide = {
 {
 ["from"] = 215,
 ["id"] = "215-238",
-["note"] = "Untested Forever beta chapter. Keep all 40 casings for Hi-Explosive Bombs; yellow and green crafts may need extra Mithril Bars.",
+["note"] = "Keep all 40 casings for Hi-Explosive Bombs; yellow and green crafts may need extra Mithril Bars.",
 ["to"] = 238,
 ["variants"] = {
 {
@@ -660,10 +590,6 @@ module.Guide = {
 {
 ["itemID"] = 6219,
 ["quantity"] = 1
-},
-{
-["itemID"] = 10498,
-["quantity"] = 1
 }
 },
 ["spellID"] = 12599,
@@ -674,7 +600,7 @@ module.Guide = {
 {
 ["from"] = 238,
 ["id"] = "238-250",
-["note"] = "Untested Forever beta chapter. Use the saved casings, triggers and 40 solid powders.",
+["note"] = "Use the saved casings, triggers and 40 solid powders.",
 ["to"] = 250,
 ["variants"] = {
 {
@@ -701,10 +627,6 @@ module.Guide = {
 {
 ["itemID"] = 6219,
 ["quantity"] = 1
-},
-{
-["itemID"] = 10498,
-["quantity"] = 1
 }
 },
 ["spellID"] = 12619,
@@ -713,56 +635,72 @@ module.Guide = {
 }
 },
 {
+["note"] = "Set aside 30 Dense Blasting Powders if you plan to make Thorium Grenades. Bring extra Dense Stone if skill gains slow down.",
+["to"] = 260,
 ["from"] = 250,
 ["id"] = "250-260",
-["note"] = "Untested Forever beta chapter. Allow extra Dense Stone for yellow crafts.",
-["to"] = 260,
 ["variants"] = {
 {
-["count"] = 30,
+["requiredTools"] = {
+
+},
+["count"] = 44,
+["title"] = "Dense Blasting Powder",
 ["materials"] = {
 {
 12365,
-60
-}
-},
-["requiredTools"] = {
-{
-["itemID"] = 5956,
-["quantity"] = 1
-},
-{
-["itemID"] = 6219,
-["quantity"] = 1
-},
-{
-["itemID"] = 10498,
-["quantity"] = 1
+88
 }
 },
 ["spellID"] = 19788,
-["title"] = "Dense Blasting Powder"
+["outputItemID"] = 15992,
+["outputCount"] = 1
 }
 }
 },
 {
+["note"] = "Choose 20 Thorium Widgets or make 10 widgets first and use them in 10 Thorium Grenade crafts. Sovik and Gearcutter Cogspinner sell both schematics.",
+["to"] = 280,
 ["from"] = 260,
-["id"] = "260-285",
-["note"] = "Untested Forever beta chapter. Buy Schematic: Thorium Widget from Sovik (Horde) or Gearcutter Cogspinner (Alliance). Limited stock may require waiting.",
-["to"] = 285,
+["id"] = "260-280",
 ["variants"] = {
 {
-["count"] = 35,
+["recipeItemID"] = 16042,
+["requiredTools"] = {
+{
+["itemID"] = 5956,
+["quantity"] = 1
+},
+{
+["itemID"] = 6219,
+["quantity"] = 1
+}
+},
+["count"] = 20,
+["title"] = "Thorium Widget",
 ["materials"] = {
 {
 12359,
-105
+60
 },
 {
 14047,
-35
+20
 }
 },
+["shoppingRequirements"] = {
+{
+16042,
+1
+}
+},
+["spellID"] = 19791
+},
+{
+["spellID"] = 19790,
+["title"] = "Thorium Widgets, then Thorium Grenades",
+["recipeItemID"] = 16041,
+["note"] = "Make 10 Thorium Widgets with 30 Thorium Bars and 10 Runecloth before crafting the grenades. Keep the powders from the previous step.",
 ["requiredTools"] = {
 {
 ["itemID"] = 5956,
@@ -771,31 +709,48 @@ module.Guide = {
 {
 ["itemID"] = 6219,
 ["quantity"] = 1
-},
-{
-["itemID"] = 10498,
-["quantity"] = 1
 }
 },
-["spellID"] = 19791,
-["title"] = "Thorium Widget"
-}
-}
+["shoppingRequirements"] = {
+{
+16042,
+1
 },
 {
-["from"] = 285,
-["id"] = "285-300",
-["note"] = "Untested Forever beta chapter. Buy Schematic: Thorium Tube from Xizzer Fizzbolt in Everlook. The Forever guide says it binds on pickup: purchase it on the character leveling Engineering.",
-["to"] = 300,
-["variants"] = {
-{
-["count"] = 20,
+16041,
+1
+}
+},
+["count"] = 10,
 ["materials"] = {
 {
 12359,
-120
+30
+},
+{
+14047,
+30
+},
+{
+15992,
+30
+},
+{
+15994,
+10
+}
+}
+}
 }
 },
+{
+["note"] = "Buy the limited-stock schematic from Xizzer Fizzbolt in Everlook on the engineer who will learn it. Thorium Tube turns yellow at 295. Prepare extra bars if you fall short.",
+["to"] = 300,
+["from"] = 280,
+["id"] = "280-300",
+["variants"] = {
+{
+["recipeItemID"] = 16047,
 ["requiredTools"] = {
 {
 ["itemID"] = 5956,
@@ -804,14 +759,23 @@ module.Guide = {
 {
 ["itemID"] = 6219,
 ["quantity"] = 1
-},
-{
-["itemID"] = 10498,
-["quantity"] = 1
 }
 },
-["spellID"] = 19795,
-["title"] = "Thorium Tube"
+["count"] = 21,
+["title"] = "Thorium Tube",
+["materials"] = {
+{
+12359,
+126
+}
+},
+["shoppingRequirements"] = {
+{
+16047,
+1
+}
+},
+["spellID"] = 19795
 }
 }
 }
@@ -823,21 +787,21 @@ module.Guide = {
 ["locationIDs"] = {
 "buzzek-bracketswing"
 },
-["note"] = "Visit Buzzek in Gadgetzan at 200 for the next recipes. The source marks its 200-300 chapter as untested in Forever beta.",
+["note"] = "Visit Buzzek in Gadgetzan at 200 to learn the next recipes. Artisan training also requires character level 35.",
 ["rank"] = "Artisan Engineering",
 ["skill"] = 200
 }
 }
 },
 ["id"] = "forever-engineering-1-300",
-["introduction"] = "Engineering 1-300 from the Forever guide. Quantities are estimates; yellow and green recipes may require extra crafts. Keep the components reserved for later steps. This follows the complete powder route, with Silver Contact or Flying Tiger Goggles at 100-105. The source marks 200-300 as untested in the beta; confirm access to Artisan recipes and schematics before buying those materials.",
+["introduction"] = "Engineering 1-300 from the Forever guide. Quantities are estimates; yellow and green recipes may require extra crafts. Keep the components reserved for later steps. Choose Silver Contact or Flying Tiger Goggles at 100-105. Use an anvil for the metalwork and assembled devices that require it.",
 ["locations"] = {
 ["aedi-thriceforged"] = {
 ["faction"] = "Neutral",
 ["mapID"] = 2521,
 ["name"] = "Aedi Thriceforged",
 ["x"] = 44.9,
-["y"] = 44.3,
+["y"] = 44.2,
 ["zone"] = Z["ZEPHRAS_ISLE"]
 },
 ["bronk-guzzlegear"] = {
@@ -956,7 +920,7 @@ module.Guide = {
 ["faction"] = "Alliance",
 ["mapID"] = 1453,
 ["name"] = "Sprite Jumpsprocket",
-["x"] = 61.9,
+["x"] = 61.8,
 ["y"] = 30.7,
 ["zone"] = Z["STORMWIND_CITY"]
 },
@@ -965,22 +929,22 @@ module.Guide = {
 ["mapID"] = 2521,
 ["name"] = "Strange Hermit",
 ["x"] = 54.0,
-["y"] = 38.9,
+["y"] = 39.0,
 ["zone"] = Z["ZEPHRAS_ISLE"]
 },
 ["thrawn-boltar"] = {
 ["faction"] = "Alliance",
 ["mapID"] = 1426,
 ["name"] = "Thrawn Boltar",
-["x"] = 45.4,
-["y"] = 51.6,
+["x"] = 45.3,
+["y"] = 51.5,
 ["zone"] = Z["DUN_MOROGH"]
 },
 ["thund"] = {
 ["faction"] = "Horde",
 ["mapID"] = 1454,
 ["name"] = "Thund",
-["x"] = 75.8,
+["x"] = 75.9,
 ["y"] = 24.4,
 ["zone"] = Z["ORGRIMMAR"]
 },
@@ -1005,11 +969,14 @@ module.Guide = {
 ["mapID"] = 1452,
 ["name"] = "Xizzer Fizzbolt",
 ["x"] = 60.8,
-["y"] = 38.6,
+["y"] = 38.5,
 ["zone"] = Z["WINTERSPRING"]
 }
 },
 ["materialNames"] = {
+[15992] = "Dense Blasting Powder",
+[15994] = "Thorium Widget",
+[16041] = "Schematic: Thorium Grenade",
 [10498] = "Gyromatic Micro-Adjustor",
 [10505] = "Solid Blasting Powder",
 [10560] = "Unstable Trigger",
@@ -1018,6 +985,8 @@ module.Guide = {
 [12359] = "Thorium Bar",
 [12365] = "Dense Stone",
 [14047] = "Runecloth",
+[16042] = "Schematic: Thorium Widget",
+[16047] = "Schematic: Thorium Tube",
 [2318] = "Light Leather",
 [2319] = "Medium Leather",
 [2589] = "Linen Cloth",
@@ -1045,6 +1014,38 @@ module.Guide = {
 [818] = "Tigerseye"
 },
 ["materialSources"] = {
+[15992] = {
+["kind"] = "craft",
+["stepID"] = "250-260",
+["spellID"] = 19788,
+["ingredients"] = {
+{
+12365,
+2
+}
+},
+["outputCount"] = 1
+},
+[15994] = {
+["kind"] = "craft",
+["stepID"] = "260-280",
+["spellID"] = 19791,
+["ingredients"] = {
+{
+12359,
+3
+},
+{
+14047,
+1
+}
+},
+["outputCount"] = 1
+},
+[16041] = {
+["kind"] = "supply",
+["note"] = "Buy the schematic from Sovik or Gearcutter Cogspinner."
+},
 [10498] = {
 ["kind"] = "craft",
 ["note"] = "Keep the components crafted in 194-195 for later steps.",
@@ -1084,6 +1085,12 @@ module.Guide = {
 [14047] = {
 ["kind"] = "auction",
 ["note"] = "Obtain Runecloth through gathering, trade or the Auction House."
+},
+[16042] = {
+["kind"] = "supply"
+},
+[16047] = {
+["kind"] = "supply"
 },
 [2318] = {
 ["kind"] = "auction",
@@ -1216,13 +1223,23 @@ module.Guide = {
 
 },
 ["source"] = "https://www.wow-professions.com/forever/engineering-leveling-guide",
-["sourceDate"] = "2026-10-25",
-["sourceHash"] = "8e5e22d17dbab1c4f427b1d33c8f7b4acd214fb42be87326096c88d733834d10",
+["sourceDate"] = "2026-11-20",
+["sourceHash"] = "54e68794b85bcbe9ed24afa2aa3991a45ab583ba6c4c922023a371cac964383c",
+["stepProgressMigrations"] = {
+["260-285"] = {
+"260-280"
+},
+["285-300"] = {
+"280-300"
+}
+},
 ["supplies"] = {
 {
 ["faction"] = "Alliance",
 ["id"] = "gearcutter-cogspinner",
 ["items"] = {
+[16041] = true,
+[16042] = true,
 [2880] = true,
 [4357] = true,
 [4364] = true,
@@ -1238,6 +1255,8 @@ module.Guide = {
 ["faction"] = "Horde",
 ["id"] = "sovik",
 ["items"] = {
+[16041] = true,
+[16042] = true,
 [2880] = true,
 [4357] = true,
 [4364] = true,
@@ -1260,14 +1279,15 @@ module.Guide = {
 },
 ["mapID"] = 1426,
 ["name"] = "Thrawn Boltar",
-["x"] = 45.4,
-["y"] = 51.6,
+["x"] = 45.3,
+["y"] = 51.5,
 ["zone"] = Z["DUN_MOROGH"]
 },
 {
 ["faction"] = "Neutral",
 ["id"] = "xizzer-fizzbolt",
 ["items"] = {
+[16047] = true,
 [2880] = true,
 [4357] = true,
 [4364] = true,
@@ -1278,7 +1298,7 @@ module.Guide = {
 ["mapID"] = 1452,
 ["name"] = "Xizzer Fizzbolt",
 ["x"] = 60.8,
-["y"] = 38.6,
+["y"] = 38.5,
 ["zone"] = Z["WINTERSPRING"]
 }
 },

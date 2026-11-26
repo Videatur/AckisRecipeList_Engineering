@@ -50,6 +50,178 @@ function module:InitializeRecipes()
     -- Forever
     -------------------------------------------------------------------------------
 
+    recipe = AddRecipe(1302161, Q.COMMON)
+        recipe:SetSkillLevels(65, 65, 65, 72, 80)
+        recipe:SetRecipeItem(277470, "BIND_ON_PICKUP")
+        recipe:SetCraftedItem(277132, "BIND_ON_PICKUP")
+        recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+        recipe:AddFilters(F.ALLIANCE, F.HORDE)
+        recipe:AddQuest(92911)
+        recipe:AddMobDrop(276061)
+
+
+    -- SAF-T Jumbo Dynamite -- 1266911
+    recipe = AddRecipe(1266911, Q.COMMON)
+    recipe:SetSkillLevels(150, 150, 150, 160, 170)
+    recipe:SetRecipeItem(264208, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260798, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(1054, 275045)
+
+    -- Shafety Sheep -- 1266913
+    recipe = AddRecipe(1266913, Q.COMMON)
+    recipe:SetSkillLevels(175, 175, 200, 212, 225)
+    recipe:SetRecipeItem(264210, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260800, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(1094)
+
+    -- EZ-Thro Bronze Mortar -- 1266915
+    recipe = AddRecipe(1266915, Q.COMMON)
+    recipe:SetSkillLevels(190, 190, 210, 220, 230)
+    recipe:SetRecipeItem(264212, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260802, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_TRINKET")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(2570)
+
+    -- EZ-Thro Grenade -- 1266916
+    recipe = AddRecipe(1266916, Q.COMMON)
+    recipe:SetSkillLevels(200, 200, 200, 220, 240)
+    recipe:SetRecipeItem(264213, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260803, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE, F.INSTANCE)
+    recipe:AddMobDrop(7030)
+
+    -- SAF-T Bomb -- 1266918
+    recipe = AddRecipe(1266918, Q.COMMON)
+    recipe:SetSkillLevels(215, 215, 215, 230, 245)
+    recipe:SetRecipeItem(264215, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260805, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(5616)
+
+    -- SAF-T Casing -- 1266917
+    recipe = AddRecipe(1266917, Q.COMMON)
+    recipe:SetSkillLevels(215, 215, 215, 217, 220)
+    recipe:SetRecipeItem(264214, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260804, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_MATERIALS")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(5839)
+
+    -- EZ-Thro Tru-Trigger -- 1266921
+    recipe = AddRecipe(1266921, Q.COMMON)
+    recipe:SetSkillLevels(240, 240, 240, 242, 245)
+    recipe:SetRecipeItem(264218, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260808, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_MATERIALS")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(2656)
+
+    -- Tru-Trigger Frag Bomb -- 1266922
+    recipe = AddRecipe(1266922, Q.COMMON)
+    recipe:SetSkillLevels(240, 240, 240, 260, 280)
+    recipe:SetRecipeItem(264219, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260809, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(5474)
+
+    -- Unsanctified Grenade -- 1317270
+    recipe = AddRecipe(1317270, Q.COMMON)
+    recipe:SetSkillLevels(260, 260, 280, 290, 300)
+    recipe:SetRecipeItem(284870, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(284869, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(2287)
+
+    -- SAF-T Clever Dynamite -- 1266927
+    recipe = AddRecipe(1266927, Q.COMMON)
+    recipe:SetSkillLevels(275, 275, 275, 285, 295)
+    recipe:SetRecipeItem(264224, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260814, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(7033)
+
+    -- EZ-Thro Shell -- 1266928
+    recipe = AddRecipe(1266928, Q.COMMON)
+    recipe:SetSkillLevels(285, 285, 285, 287, 290)
+    recipe:SetRecipeItem(264225, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260815, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_MATERIALS")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(7372)
+
+    -- EZ-Thro Thorium Grenade -- 1266929
+    recipe = AddRecipe(1266929, Q.COMMON)
+    recipe:SetSkillLevels(285, 285, 285, 295, 305)
+    recipe:SetRecipeItem(264226, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260816, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(8527)
+
+    -- EZ-Thro Dark Bomb -- 1266930
+    recipe = AddRecipe(1266930, Q.COMMON)
+    recipe:SetSkillLevels(300, 300, 320, 330, 340)
+    recipe:SetRecipeItem(264227, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260817, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(8545)
+
+    -- Anarchist's Workbench -- 1263083
+    recipe = AddRecipe(1263083, Q.UNCOMMON)
+    recipe:SetSkillLevels(300, 300, 300, 300, 300)
+    recipe:SetRecipeItem(273117, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(279989, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE, F.INSTANCE)
+    recipe:AddMobDrop(11058)
+
+    -- EZ and SAF Field Transporter: Mt. Hyjal -- 1266934
+    recipe = AddRecipe(1266934, Q.COMMON)
+    recipe:SetSkillLevels(300, 300, 320, 330, 340)
+    recipe:SetRecipeItem(264231, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260821, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_TRINKET")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(250027)
+
+    -- EZ-Thro Field Transporter: Gadgetzan -- 1266932
+    recipe = AddRecipe(1266932, Q.COMMON)
+    recipe:SetSkillLevels(300, 300, 320, 330, 340)
+    recipe:SetRecipeItem(264229, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260819, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_TRINKET")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE, F.INSTANCE)
+    recipe:AddMobDrop(10498)
+
+    -- EZ-Thro Mana Bomb -- 1266931
+    recipe = AddRecipe(1266931, Q.COMMON)
+    recipe:SetSkillLevels(300, 300, 320, 330, 340)
+    recipe:SetRecipeItem(264228, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260818, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(9862)
+
+    -- SAF-T Emergency Ripper: Everlook -- 1266933
+    recipe = AddRecipe(1266933, Q.COMMON)
+    recipe:SetSkillLevels(300, 300, 320, 330, 340)
+    recipe:SetRecipeItem(264230, "BIND_ON_EQUIP")
+    recipe:SetCraftedItem(260820, "BIND_ON_EQUIP")
+    recipe:SetItemFilterType("ENGINEERING_TRINKET")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE, F.INSTANCE)
+    recipe:AddMobDrop(10426)
+
     -- Thorium Shells -- 19800
     recipe = AddRecipe(19800, Q.UNCOMMON)
     recipe:SetSkillLevels(285, 285, 305, 315, 325)
@@ -57,7 +229,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(15997, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.AHNQIRAJ, Z.BLACKROCK_DEPTHS, Z.BLACKROCK_SPIRE, Z.BLACKWING_LAIR, Z.DEMON_FALL_CANYON, Z.DIRE_MAUL, Z.KARAZHAN_CRYPTS, Z.MOLTEN_CORE, Z.NAXXRAMAS, Z.RUINS_OF_AHNQIRAJ, Z.SCARLET_ENCLAVE, Z.SCHOLOMANCE, Z.STORM_CLIFFS, Z.STRATHOLME, Z.THE_TAINTED_SCAR, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ZULGURUB, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.AHNQIRAJ, Z.BLACKROCK_DEPTHS, Z.BLACKROCK_SPIRE, Z.BLACKWING_LAIR, Z.DEMON_FALL_CANYON, Z.DIRE_MAUL, Z.KARAZHAN_CRYPTS, Z.MARAUDON, Z.MOLTEN_CORE, Z.NAXXRAMAS, Z.RUINS_OF_AHNQIRAJ, Z.SCARLET_ENCLAVE, Z.SCHOLOMANCE, Z.STORM_CLIFFS, Z.STRATHOLME, Z.THE_TAINTED_SCAR, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ZULGURUB, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Shredder Autosalvage Unit -- 424641
     recipe = AddRecipe(424641, Q.UNCOMMON)
@@ -106,7 +278,7 @@ function module:InitializeRecipes()
 
     -- Repair Bot -- 1263034
     recipe = AddRecipe(1263034, Q.UNCOMMON)
-    recipe:SetSkillLevels(140, 140, 140, 142, 145)
+    recipe:SetSkillLevels(140, 140, 140, 140, 140)
     recipe:SetRecipeItem(273092, "BIND_ON_EQUIP")
     recipe:SetCraftedItem(279949, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
@@ -127,9 +299,10 @@ function module:InitializeRecipes()
     recipe:SetSkillLevels(190, 190, 190, 197, 205)
     recipe:SetRecipeItem(269901, "BIND_ON_PICKUP")
     recipe:SetCraftedItem(269900, "BIND_ON_EQUIP")
-    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:SetItemFilterType("ENGINEERING_TOY")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddVendor(253139, 253140)
+    recipe:AddRepVendor(FAC.MAGRAM_CLAN_CENTAUR, REP.HONORED, 253139)
+    recipe:AddRepVendor(FAC.GELKIS_CLAN_CENTAUR, REP.EXALTED, 253140)
     recipe:AddQuest(1371)
 
     -- Hoof-Shaped Foot Pedal -- 1286796
@@ -139,7 +312,8 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(269902, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddVendor(253139, 253140)
+    recipe:AddRepVendor(FAC.MAGRAM_CLAN_CENTAUR, REP.HONORED, 253139)
+    recipe:AddRepVendor(FAC.GELKIS_CLAN_CENTAUR, REP.EXALTED, 253140)
     recipe:AddQuest(1371)
 
     -- 9-60 Battery Pack -- 1293088
@@ -211,7 +385,7 @@ function module:InitializeRecipes()
 
     -- Reagent Bot -- 1230656
     recipe = AddRecipe(1230656, Q.COMMON)
-    recipe:SetSkillLevels(20, 20, 20, 22, 25)
+    recipe:SetSkillLevels(20, 20, 20, 20, 20)
     recipe:SetCraftedItem(279950, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
@@ -315,8 +489,8 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(260806, "BIND_ON_PICKUP")
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddRepVendor(FAC.DUROTAR_SUPPLY_AND_LOGISTICS, REP.FRIENDLY, 248200)
-    recipe:AddRepVendor(FAC.AZEROTH_COMMERCE_AUTHORITY, REP.FRIENDLY, 256733)
+    recipe:AddRepVendor(FAC.DUROTAR_SUPPLY_AND_LOGISTICS, REP.HONORED, 248200)
+    recipe:AddRepVendor(FAC.AZEROTH_COMMERCE_AUTHORITY, REP.HONORED, 256733)
     recipe:AddMerchantFavor(270)
 
     -- Compact Critter Carrier -- 1266920
@@ -326,8 +500,8 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(260807, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddRepVendor(FAC.DUROTAR_SUPPLY_AND_LOGISTICS, REP.FRIENDLY, 248200)
-    recipe:AddRepVendor(FAC.AZEROTH_COMMERCE_AUTHORITY, REP.FRIENDLY, 256733)
+    recipe:AddRepVendor(FAC.DUROTAR_SUPPLY_AND_LOGISTICS, REP.HONORED, 248200)
+    recipe:AddRepVendor(FAC.AZEROTH_COMMERCE_AUTHORITY, REP.HONORED, 256733)
     recipe:AddMerchantFavor(270)
 
     -- SAF-T Disposable Parachute -- 1266923
@@ -512,8 +686,8 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(285277, "BIND_ON_PICKUP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddRepVendor(FAC.DUROTAR_SUPPLY_AND_LOGISTICS, REP.FRIENDLY, 248200)
-    recipe:AddRepVendor(FAC.AZEROTH_COMMERCE_AUTHORITY, REP.FRIENDLY, 256733)
+    recipe:AddRepVendor(FAC.DUROTAR_SUPPLY_AND_LOGISTICS, REP.HONORED, 248200)
+    recipe:AddRepVendor(FAC.AZEROTH_COMMERCE_AUTHORITY, REP.HONORED, 256733)
     recipe:AddMerchantFavor(270)
 
     -- Satchel of Dark Iron Bombs -- 1317961
@@ -527,13 +701,31 @@ function module:InitializeRecipes()
     recipe:AddRepVendor(FAC.AZEROTH_COMMERCE_AUTHORITY, REP.HONORED, 256733)
     recipe:AddMerchantFavor(270)
 
+    -- SAF-T Tube -- 1266926
+    recipe = AddRecipe(1266926, Q.COMMON)
+    recipe:SetSkillLevels(275, 275, 275, 277, 280)
+    recipe:SetRecipeItem(264223)
+    recipe:SetCraftedItem(260813)
+    recipe:SetItemFilterType("ENGINEERING_MATERIALS")
+    recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddMobDrop(7037)
+
+    -- Dimensional Transporter - Mt. Hyjal -- 1266936
+    recipe = AddRecipe(1266936, Q.UNCOMMON)
+    recipe:SetSkillLevels(300, 300, 320, 330, 340)
+    recipe:SetRecipeItem(264233, "BIND_ON_PICKUP")
+    recipe:SetCraftedItem(260823, "BIND_ON_USE")
+    recipe:SetItemFilterType("ENGINEERING_TRINKET")
+    recipe:AddFilters(F.ALLIANCE)
+    recipe:AddQuest(91564)
+
 
     -- ----------------------------------------------------------------------------
     -- Classic.
     -- ----------------------------------------------------------------------------
     -- Rough Blasting Powder -- 3918
     recipe = AddRecipe(3918, Q.COMMON)
-    recipe:SetSkillLevels(20, 20, 20, 30, 40)
+    recipe:SetSkillLevels(1, 1, 20, 30, 40)
     recipe:SetCraftedItem(4357, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_MATERIALS")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
@@ -541,7 +733,7 @@ function module:InitializeRecipes()
 
     -- Rough Dynamite -- 3919
     recipe = AddRecipe(3919, Q.COMMON)
-    recipe:SetSkillLevels(30, 30, 30, 45, 60)
+    recipe:SetSkillLevels(1, 1, 30, 45, 60)
     recipe:SetCraftedItem(4358, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
@@ -549,9 +741,9 @@ function module:InitializeRecipes()
 
     -- Crafted Light Shot -- 3920
     recipe = AddRecipe(3920, Q.COMMON)
-    recipe:SetSkillLevels(30, 30, 30, 45, 60)
+    recipe:SetSkillLevels(1, 1, 30, 45, 60)
     recipe:SetCraftedItem(8067, "BIND_ON_EQUIP")
-    recipe:SetItemFilterType("ENGINEERING_MATERIALS")
+    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddCustom("DEFAULT_RECIPE")
 
@@ -586,7 +778,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(4401, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_PET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.GNOMEREGAN, Z.RAGEFIRE_CHASM, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_HALL_OF_THANES, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.GNOMEREGAN, Z.RAGEFIRE_CHASM, Z.RUINS_OF_LORDAERON, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_HALL_OF_THANES, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Coarse Blasting Powder -- 3929
     recipe = AddRecipe(3929, Q.COMMON)
@@ -660,8 +852,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(4372, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_GUN")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddLimitedVendor(2682, 1)
-    recipe:AddVendor(6730)
+    recipe:AddLimitedVendor(2682, 1, 6730, 1)
 
     -- Shadow Goggles -- 3940
     recipe = AddRecipe(3940, Q.UNCOMMON)
@@ -670,7 +861,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(4373, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_HEAD")
     recipe:AddFilters(F.ALLIANCE, F.HORDE, F.CASTER, F.HEALER)
-    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.GNOMEREGAN, Z.RAGEFIRE_CHASM, Z.RAZORFEN_KRAUL, Z.RUINS_OF_LORDAERON, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_STOCKADE, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.GNOMEREGAN, Z.RAGEFIRE_CHASM, Z.RAZORFEN_KRAUL, Z.RUINS_OF_LORDAERON, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_HALL_OF_THANES, Z.THE_STOCKADE, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Small Bronze Bomb -- 3941
     recipe = AddRecipe(3941, Q.COMMON)
@@ -690,12 +881,13 @@ function module:InitializeRecipes()
 
     -- Flame Deflector -- 3944
     recipe = AddRecipe(3944, Q.UNCOMMON)
+    recipe:AddWorldDrop(Z.GNOMEREGAN)
     recipe:SetSkillLevels(125, 125, 125, 150, 175)
     recipe:SetRecipeItem(4411, "BIND_ON_EQUIP")
     recipe:SetCraftedItem(4376, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.GNOMEREGAN)
+    recipe:AddMobDrop(7800)
 
     -- Heavy Blasting Powder -- 3945
     recipe = AddRecipe(3945, Q.COMMON)
@@ -737,7 +929,7 @@ function module:InitializeRecipes()
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddLimitedVendor(2682, 1, 2683, 1, 216672, 1)
-    recipe:AddMobDrop(1032)
+    recipe:AddMobDrop(1032, 271750)
 
     -- Bronze Framework -- 3953
     recipe = AddRecipe(3953, Q.COMMON)
@@ -754,7 +946,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(4383, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_GUN")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.GNOMEREGAN, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.RUINS_OF_LORDAERON, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_STOCKADE, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.EXCAVATION_SITE_WETLANDS, Z.GNOMEREGAN, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.RUINS_OF_LORDAERON, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_STOCKADE, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Explosive Sheep -- 3955
     recipe = AddRecipe(3955, Q.COMMON)
@@ -779,8 +971,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(4386, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddLimitedVendor(2684, 1)
-    recipe:AddVendor(12246)
+    recipe:AddVendor(2684, 12246)
 
 
     -- Iron Strut -- 3958
@@ -793,12 +984,13 @@ function module:InitializeRecipes()
 
     -- Discombobulator Ray -- 3959
     recipe = AddRecipe(3959, Q.UNCOMMON)
+    recipe:AddWorldDrop(Z.GNOMEREGAN)
     recipe:SetSkillLevels(160, 160, 180, 190, 200)
     recipe:SetRecipeItem(4413, "BIND_ON_EQUIP")
     recipe:SetCraftedItem(4388, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE, F.CASTER, F.HEALER)
-    recipe:AddWorldDrop(Z.GNOMEREGAN)
+    recipe:AddMobDrop(7800)
 
     -- Portable Bronze Mortar -- 3960
     recipe = AddRecipe(3960, Q.UNCOMMON)
@@ -848,7 +1040,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(4393, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_HEAD")
     recipe:AddFilters(F.ALLIANCE, F.HORDE, F.CASTER, F.HEALER)
-    recipe:AddWorldDrop(Z.GNOMEREGAN, Z.RAZORFEN_DOWNS, Z.SCARLET_MONASTERY, Z.ALTERAC_VALLEY, Z.DESOLACE, Z.STRANGLETHORN_VALE)
+    recipe:AddWorldDrop(Z.ALTERAC_VALLEY, Z.BADLANDS, Z.BLACKFATHOM_DEEPS, Z.DESOLACE, Z.GNOMEREGAN, Z.LOCH_MODAN, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.SCARLET_MONASTERY, Z.STRANGLETHORN_VALE)
 
     -- Big Iron Bomb -- 3967
     recipe = AddRecipe(3967, Q.COMMON)
@@ -865,7 +1057,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(4395, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.GNOMEREGAN, Z.MARAUDON, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.SCARLET_MONASTERY, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ULDAMAN, Z.ZULFARRAK, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.EXCAVATION_SITE_WETLANDS, Z.GNOMEREGAN, Z.MARAUDON, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.SCARLET_MONASTERY, Z.THE_STOCKADE, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ULDAMAN, Z.ZULFARRAK, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Mechanical Dragonling -- 3969
     recipe = AddRecipe(3969, Q.COMMON)
@@ -875,16 +1067,18 @@ function module:InitializeRecipes()
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddLimitedVendor(2687, 1)
+    recipe:AddMobDrop(677)
 
     -- Gnomish Cloaking Device -- 3971
     recipe = AddRecipe(3971, Q.COMMON)
+    recipe:AddWorldDrop(Z.GNOMEREGAN)
     recipe:SetSkillLevels(200, 200, 220, 230, 240)
     recipe:SetRecipeItem(7742, "BIND_ON_PICKUP")
     recipe:SetCraftedItem(4397, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddLimitedVendor(6777, 1)
-    recipe:AddWorldDrop(Z.GNOMEREGAN)
+    recipe:AddMobDrop(7800)
 
     -- Large Seaforium Charge -- 3972
     recipe = AddRecipe(3972, Q.UNCOMMON)
@@ -946,13 +1140,14 @@ function module:InitializeRecipes()
 
     -- Flash Bomb -- 8243
     recipe = AddRecipe(8243, Q.UNCOMMON)
+    recipe:AddWorldDrop(Z.GNOMEREGAN)
     recipe:SetSkillLevels(185, 185, 185, 205, 225)
     recipe:SetRecipeItem(6672, "BIND_ON_EQUIP")
     recipe:SetCraftedItem(4852, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddQuest(1559)
-    recipe:AddWorldDrop(Z.GNOMEREGAN)
+    recipe:AddMobDrop(7800)
 
     -- Clockwork Box -- 8334
     recipe = AddRecipe(8334, Q.COMMON)
@@ -969,29 +1164,30 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(6714, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.GNOMEREGAN, Z.RAGEFIRE_CHASM, Z.RUINS_OF_LORDAERON, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_HALL_OF_THANES, Z.THE_STOCKADE, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.GNOMEREGAN, Z.RAGEFIRE_CHASM, Z.RAZORFEN_KRAUL, Z.RUINS_OF_LORDAERON, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_HALL_OF_THANES, Z.THE_STOCKADE, Z.WAILING_CAVERNS, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Goblin Rocket Boots -- 8895
     recipe = AddRecipe(8895, Q.UNCOMMON)
+    recipe:AddWorldDrop(Z.GNOMEREGAN)
     recipe:SetRecipeItem(7192, "BIND_ON_EQUIP")
-    recipe:SetSkillLevels(130, 225, 245, 255, 265)
+    recipe:SetSkillLevels(130, 130, 245, 255, 265)
     recipe:SetCraftedItem(7189, "BIND_ON_EQUIP")
     recipe:SetSpecialty(20222)
     recipe:SetItemFilterType("ENGINEERING_FEET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddTrainer(8126, 8738, 260562)
-    recipe:AddWorldDrop(Z.GNOMEREGAN)
+    recipe:AddMobDrop(7800)
 
     -- Gnomish Universal Remote -- 9269
     recipe = AddRecipe(9269, Q.COMMON)
+    recipe:AddWorldDrop(Z.GNOMEREGAN)
     recipe:SetSkillLevels(125, 125, 150, 162, 175)
     recipe:SetRecipeItem(7560, "BIND_ON_PICKUP")
     recipe:SetCraftedItem(7506, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddLimitedVendor(5175, 1)
-    recipe:AddVendor(6730)
-    recipe:AddWorldDrop(Z.GNOMEREGAN)
+    recipe:AddLimitedVendor(5175, 1, 6730, 1)
+    recipe:AddMobDrop(7800)
 
     -- Aquadynamic Fish Attractor -- 9271
     recipe = AddRecipe(9271, Q.COMMON)
@@ -1003,13 +1199,15 @@ function module:InitializeRecipes()
 
     -- Goblin Jumper Cables -- 9273
     recipe = AddRecipe(9273, Q.COMMON)
-    recipe:SetSkillLevels(165, 165, 165, 180, 200)
+    recipe:AddWorldDrop(Z.GNOMEREGAN, Z.HILLSBRAD_FOOTHILLS)
+    recipe:SetSkillLevels(165, 165, 160, 180, 200)
     recipe:SetRecipeItem(7561, "BIND_ON_PICKUP")
     recipe:SetCraftedItem(7148, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddLimitedVendor(3134, 1, 3537, 1, 4086, 1, 12246, 1)
-    recipe:AddWorldDrop(Z.GNOMEREGAN, Z.HILLSBRAD_FOOTHILLS)
+    recipe:AddLimitedVendor(3134, 1, 3537, 1, 4086, 1)
+    recipe:AddVendor(12246)
+    recipe:AddMobDrop(2371, 7800)
 
     -- Gold Power Core -- 12584
     recipe = AddRecipe(12584, Q.COMMON)
@@ -1042,7 +1240,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(10499, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_HEAD")
     recipe:AddFilters(F.ALLIANCE, F.HORDE, F.CASTER, F.HEALER)
-    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.EXCAVATION_SITE_WETLANDS, Z.GNOMEREGAN, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_STOCKADE, Z.ULDAMAN, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.BLACKFATHOM_DEEPS, Z.EXCAVATION_SITE_WETLANDS, Z.GNOMEREGAN, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.SCARLET_MONASTERY, Z.SHADOWFANG_KEEP, Z.THE_DEADMINES, Z.THE_STOCKADE, Z.ULDAMAN, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Mithril Tube -- 12589
     recipe = AddRecipe(12589, Q.COMMON)
@@ -1091,7 +1289,8 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(10546, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_ITEM_ENHANCEMENT")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddLimitedVendor(8679, 1, 9544, 1)
+    recipe:AddLimitedVendor(9544, 1)
+    recipe:AddVendor(8679)
 
     -- Mithril Casing -- 12599
     recipe = AddRecipe(12599, Q.COMMON)
@@ -1125,7 +1324,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(10510, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_GUN")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.BLACKROCK_DEPTHS, Z.GNOMEREGAN, Z.MARAUDON, Z.RAZORFEN_DOWNS, Z.SCARLET_MONASTERY, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ULDAMAN, Z.ZULFARRAK, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.BLACKROCK_DEPTHS, Z.GNOMEREGAN, Z.MARAUDON, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.SCARLET_MONASTERY, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ULDAMAN, Z.ZULFARRAK, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Spellpower Goggles Xtreme -- 12615
     recipe = AddRecipe(12615, Q.RARE)
@@ -1143,7 +1342,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(10518, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_BACK")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.BLACKROCK_DEPTHS, Z.GNOMEREGAN, Z.MARAUDON, Z.RAZORFEN_DOWNS, Z.SCARLET_MONASTERY, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ULDAMAN, Z.ZULFARRAK, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.BLACKROCK_DEPTHS, Z.GNOMEREGAN, Z.MARAUDON, Z.RAZORFEN_DOWNS, Z.RAZORFEN_KRAUL, Z.SCARLET_MONASTERY, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ULDAMAN, Z.ZULFARRAK, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Deepdive Helmet -- 12617
     recipe = AddRecipe(12617, Q.COMMON)
@@ -1195,6 +1394,7 @@ function module:InitializeRecipes()
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddLimitedVendor(2688, 1)
+    recipe:AddMobDrop(8504)
 
     -- Goblin Rocket Fuel Recipe -- 12715
     recipe = AddRecipe(12715, Q.COMMON)
@@ -1207,12 +1407,12 @@ function module:InitializeRecipes()
 
     -- Goblin Mortar -- 12716
     recipe = AddRecipe(12716, Q.COMMON)
-    recipe:SetSkillLevels(225, 225, 225, 235, 245)
+    recipe:SetSkillLevels(205, 205, 225, 235, 245)
     recipe:SetCraftedItem(10577, "BIND_ON_EQUIP")
     recipe:SetSpecialty(20222)
     recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddTrainer(8738, 8126)
+    recipe:AddTrainer(8126, 8738, 260562)
 
     -- Goblin Mining Helmet -- 12717
     recipe = AddRecipe(12717, Q.UNCOMMON)
@@ -1430,7 +1630,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(15995, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_GUN")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
-    recipe:AddWorldDrop(Z.AHNQIRAJ, Z.BLACKROCK_DEPTHS, Z.BLACKROCK_SPIRE, Z.BLACKWING_LAIR, Z.DIRE_MAUL, Z.KARAZHAN_CRYPTS, Z.MARAUDON, Z.MOLTEN_CORE, Z.RUINS_OF_AHNQIRAJ, Z.SCHOLOMANCE, Z.STORM_CLIFFS, Z.STRATHOLME, Z.THE_TAINTED_SCAR, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ZULFARRAK, Z.ZULGURUB, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
+    recipe:AddWorldDrop(Z.AHNQIRAJ, Z.BLACKROCK_DEPTHS, Z.BLACKROCK_SPIRE, Z.BLACKWING_LAIR, Z.DIRE_MAUL, Z.KARAZHAN_CRYPTS, Z.MARAUDON, Z.MOLTEN_CORE, Z.RUINS_OF_AHNQIRAJ, Z.SCHOLOMANCE, Z.STORM_CLIFFS, Z.STRATHOLME, Z.THE_TAINTED_SCAR, Z.THE_TEMPLE_OF_ATALHAKKAR, Z.ULDAMAN, Z.ZULFARRAK, Z.ZULGURUB, Z.EASTERN_KINGDOMS, Z.KALIMDOR)
 
     -- Lifelike Mechanical Toad -- 19793
     recipe = AddRecipe(19793, Q.UNCOMMON)
@@ -1648,7 +1848,7 @@ function module:InitializeRecipes()
     recipe:SetRecipeItem(18653, "BIND_ON_EQUIP")
     recipe:SetCraftedItem(18587, "BIND_ON_EQUIP")
     recipe:SetSpecialty(20222)
-    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:SetItemFilterType("ENGINEERING_TRINKET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddMobDrop(9499)
 
@@ -1764,6 +1964,7 @@ function module:InitializeRecipes()
     recipe:SetCraftedItem(21277, "BIND_ON_EQUIP")
     recipe:SetItemFilterType("ENGINEERING_PET")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
+    recipe:AddQuest(8798)
 
 
     -- Small Blue Rocket -- 26416
@@ -1911,9 +2112,10 @@ function module:InitializeRecipes()
     recipe:SetSkillLevels(275, 275, 295, 305, 315)
     recipe:SetRecipeItem(22729, "BIND_ON_PICKUP")
     recipe:SetCraftedItem(22728, "BIND_ON_EQUIP")
-    recipe:SetItemFilterType("ENGINEERING_CREATED_ITEM")
+    recipe:SetItemFilterType("ENGINEERING_TOY")
     recipe:AddFilters(F.ALLIANCE, F.HORDE)
     recipe:AddWorldEvent("DARKMOON_FAIRE")
+    recipe:AddVendor(14828)
     recipe:AddQuest(9249)
 
 
